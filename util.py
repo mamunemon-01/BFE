@@ -27,8 +27,8 @@ def load_caffe_detector():
 
     caffe_model = cv2.dnn.readNetFromCaffe(PROTOTXT_PATH, CAFFEMODEL_PATH)
 
-    caffe_model.setPreferableBackend(cv2.dnn.DNN_BACKEND_CUDA)
-    caffe_model.setPreferableTarget(cv2.dnn.DNN_TARGET_CUDA)
+    caffe_model.setPreferableBackend(cv2.dnn.DNN_BACKEND_OPENCV)
+    caffe_model.setPreferableTarget(cv2.dnn.DNN_TARGET_CPU)
 
     return caffe_model
     
