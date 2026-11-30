@@ -1,4 +1,6 @@
 numpy==1.23.5
+pandas<3
+streamlit
 torch
 torchvision
 opencv-python-headless
